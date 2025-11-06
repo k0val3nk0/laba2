@@ -1,0 +1,10 @@
+.vs/
+bin/
+obj/
+*.user
+*.userosscache
+*.log
+*.cache
+*.bak
+*.tmp
+packages/
